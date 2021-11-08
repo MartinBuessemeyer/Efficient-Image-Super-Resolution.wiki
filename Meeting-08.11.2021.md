@@ -1,4 +1,4 @@
-TODO Next Week:
+### TODO Next Week:
 * Initial Stuff
 * GPU Ressourcen/Zugang anfragen (Martin)
   * https://gitlab.hpi.de/deeplearning/students/cluster-usage-documentation/-/blob/master/general_information/layout.md
