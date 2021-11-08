@@ -36,7 +36,7 @@ Measurement
 * FLOPs
 * Inference speed on CPU/GPU
 
-### Plan
+### Roadmap
 1. Reproduce the RFDN results using their codes
 2. Design our network with new ideas
 3. Implementation and evaluation
