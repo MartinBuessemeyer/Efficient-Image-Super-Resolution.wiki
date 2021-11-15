@@ -122,6 +122,6 @@ training the E-RFDN model.
 
 
 ## Questions:
-What is table 2?
-what is the CCA layer? p. 11 bottom
-canonical correlation analysis layer
+- What is table 2?
+- what is the CCA layer? p. 11 bottom
+Contrast-aware channel attention layer as proposed in https://arxiv.org/pdf/1909.11856v1.pdf (see 3.2.2 and Figure 3)
