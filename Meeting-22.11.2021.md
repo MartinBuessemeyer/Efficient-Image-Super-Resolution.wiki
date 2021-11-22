@@ -12,3 +12,4 @@
 
 # Ideas
 - Pruning
+- Slides vorbereiten
