@@ -1,0 +1,9 @@
+- Previously on EISR...
+- new datasets allow testing
+- we save the best epoch
+- time measuring issues
+- we want to use PSNR and SSIM
+- we created some slides for the intermediate presentation
+  - 13.12. 15:00
+  - online
+  - ask Haojin for feedback until Friday
