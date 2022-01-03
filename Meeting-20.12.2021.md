@@ -1,0 +1,10 @@
+- Batch size
+  - Haojin agrees, that current batching (methods) is strange
+  - on different batch sizes, we can use different cutouts
+  - repeat measurements, as things were wrong
+- PSNR and SSMI are fixed
+- Pruning
+  - we should use structured pruning
+  - we should first (fully) train the model and afterwards prune and retrain
+  - (fully) train is finished if the validation score does not improve
+- repeat experiment RFDN vs RFDN-Advanced
