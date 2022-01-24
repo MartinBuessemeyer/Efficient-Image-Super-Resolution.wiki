@@ -1,0 +1,5 @@
+- Refactoring
+  - Haojin: muss man am HPI mal machen
+- Implementation of "real pruning" (remove filters, remove channel in next layers)
+- Ausblick: Messen und auswerten
+  - Haojin gespannt
