@@ -1,0 +1,9 @@
+- Pruning Results
+  - Vergleich ohne Pruning (todo)
+  - Anzahl der Parameter gehen runter
+- Lohnt es sich ein drittes Thema anzufangen?
+  - NEIN!
+- Project Report ToC
+  - Haojin ist einverstanden
+- Batching results (Batch Size impl. korrigiert)
+- Custom logging für eigene Visualisierungen
